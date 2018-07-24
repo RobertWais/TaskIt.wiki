@@ -15,11 +15,26 @@ Firebase – (Companies, Company Image, Company image layovers,Users, Tasks,)
 CoreData – (Saving image locally on user’s phone so that they don’t have to load that every time from Firebase)
 
 ## Technical
-# Models
-User – (email,username,password), (potentially tasks being worked on)
-Company – (name, unique identifier)
-Task – (contains a shape)
-Shape – (type, color)
+
+- `User` Firebase model
+  - `email: String`
+  - `username: String`
+  - `string: String`
+  - 'tasks: [Tasks]
+
+- `Company` Firebase model
+  - `name: String`
+  - `users: [User]`
+
+- 'Task' Firebase model
+  - `shape: ShapeView`
+  - `users: [User]'
+  - `description: String'
+
+- 'ShapeView' local model
+  - `type: enum`
+  - `color: UIColor'
+
 
 ## Views
 Add sketch
