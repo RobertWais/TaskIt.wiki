@@ -8,19 +8,32 @@ The audience is users who work at any area with grounds.
 
 
 # Experience
-The user opens the app to Login/Signup/Sign a Company Up. The user can sign up and during the sign up stage must give the unique identifier for their given company. The Login is if the user already has an account with a company. The sign a company up is to create a company which has a name and a unique identifier for users to acquire.
+The user opens the app to Login/Signup/Sign a Company Up. The user can sign up and during the sign up stage must give the unique identifier for their given company. The Login is if the user already has an account with a company. The sign a company up is to create a company which has a name and a unique identifier for users to acquire. Once signed in the user can insert shapes onto the blueprint that is loaded for each company and delegate tasks with those shapes based on their position. The user can also tap previous shapes and can complete a task
 
 # Technical
 Firebase – (Companies, Company Image, Company image layovers,Users, Tasks,)
 CoreData – (Saving image locally on user’s phone so that they don’t have to load that every time from Firebase)
 
+## Technical
 # Models
 User – (email,username,password), (potentially tasks being worked on)
 Company – (name, unique identifier)
 Task – (contains a shape)
 Shape – (type, color)
 
-# Daily Milestone
+## Views
+Add sketch
+
+​
+## Controllers
+StartVC
+SignUpVC
+CompanySignUpVC
+MapVC
+ConfirmVC (Modal)
+
+
+# Daily Milestones
 
 
 Week 1
