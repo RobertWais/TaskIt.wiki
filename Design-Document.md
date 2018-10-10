@@ -41,11 +41,11 @@ Add sketch
 
 ​
 ## Controllers
-StartVC \t
-SignUpVC \t
-CompanySignUpVC \t
-MapVC \t
-ConfirmVC (Modal)
+- StartVC 
+- SignUpVC 
+- CompanySignUpVC 
+- MapVC 
+- ConfirmVC (Modal)
 
 
 # Daily Milestones
